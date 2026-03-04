@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web APIs - Desarrollo Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Inicio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Web APIs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="microservicios.html">Microservicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contenedores.html">Contenedores</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="devnube.html">DevNube</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="formulario.html">Formulario</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5">
+        <h1 class="text-center mb-5">1. Tecnologías de Web APIs</h1>
+        
+        <div class="row align-items-center mb-5">
+            <div class="col-md-6">
+                <h2>API REST</h2>
+                <p><strong>REST (Representational State Transfer)</strong> es un estilo de arquitectura utilizado para construir APIs. Funciona bajo un esquema cliente-servidor estrictamente a través de HTTP. En REST, los procedimientos se determinan mediante verbos HTTP (GET, POST, PUT, DELETE) para consultar, crear, modificar o eliminar datos.</p>
+                <p>Una característica clave de las APIs RESTful es que son <em>stateless</em> (sin estado), lo que significa que el servidor no guarda información de peticiones pasadas; cada petición viaja con toda la información necesaria. Además, prefieren transferir información usando el formato JSON por su ligereza.</p>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="api-rest.png" alt="Diagrama de API REST" class="img-fluid rounded shadow">
+            </div>
+        </div>
+
+        <div class="row align-items-center mb-5 flex-md-row-reverse">
+            <div class="col-md-6">
+                <h2>Protocolo SOAP</h2>
+                <p><strong>SOAP (Simple Object Access Protocol)</strong> es un protocolo de mensajería estándar muy robusto utilizado principalmente en entornos empresariales. A diferencia de REST (que es una arquitectura), SOAP es un protocolo con reglas muy estrictas.</p>
+                <p>SOAP se comunica exclusivamente mediante el lenguaje de marcado XML y cuenta con especificaciones de seguridad integradas (WS-Security) que lo hacen ideal para transacciones financieras o aplicaciones gubernamentales que requieren un alto nivel de protección, aunque resulta más pesado y complejo de implementar que REST.</p>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="soap.jpg" alt="Diagrama de SOAP" class="img-fluid rounded shadow">
+            </div>
+        </div>
+
+        <div class="row align-items-center mb-5">
+            <div class="col-md-6">
+                <h2>JSON Web Token (JWT)</h2>
+                <p><strong>JWT</strong> es un estándar abierto para transmitir información de manera segura entre un cliente y un servidor como un objeto JSON compacto. Su uso principal en las APIs es para la <strong>autenticación y autorización</strong>.</p>
+                <p>En lugar de mantener sesiones abiertas que consumen recursos del servidor, el servidor le entrega al usuario un "Token" validado cuando inicia sesión. Luego, el cliente solo necesita enviar ese JWT en cada petición posterior para demostrar que tiene los permisos necesarios para acceder a las áreas protegidas de la API.</p>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="jwt.png" alt="Diagrama JWT" class="img-fluid rounded shadow">
+            </div>
+        </div>
+
+        <hr class="my-5">
+        <h3 class="text-center mb-4">📺 Material Extra y Recursos de Apoyo</h3>
+        
+        <div class="row mb-5">
+            <div class="col-md-6 mb-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">¿Qué es una API?</h5>
+                        <p class="text-muted small">Por EDteam</p>
+                        <div class="ratio ratio-16x9 rounded overflow-hidden">
+                            <iframe src="https://www.youtube.com/embed/u2Ms34GE14U" title="¿Qué es una API?" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="card shadow-sm h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">REST y RESTful APIs</h5>
+                        <p class="text-muted small">Por Leonardo Kuffo</p>
+                        <div class="ratio ratio-16x9 rounded overflow-hidden">
+                            <iframe src="https://www.youtube.com/embed/JD6VNRdGl98" title="REST y RESTful APIs" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="alert alert-info d-flex flex-column align-items-center text-center shadow-sm" role="alert">
+                    <h4 class="alert-heading mb-3">📘 Documentación Oficial HTTP</h4>
+                    <p class="mb-3">Para comprender cómo funciona el mundo de las APIs bajo la capa superficial, es fundamental entender el protocolo que hace todo posible: <strong>HTTP</strong>.</p>
+                    <a href="https://developer.mozilla.org/es/docs/Web/HTTP" target="_blank" class="btn btn-primary">
+                        Leer documentación en MDN Web Docs
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

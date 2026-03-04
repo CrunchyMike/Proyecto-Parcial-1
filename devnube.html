@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevNube - Desarrollo Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Inicio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Web APIs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="microservicios.html">Microservicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contenedores.html">Contenedores</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="devnube.html">DevNube</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="formulario.html">Formulario</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5">
+        <h1 class="text-center mb-5">Desarrollo de Aplicaciones para la Nube</h1>
+
+        <div class="row mb-5 align-items-center">
+            <div class="col-lg-7 mb-4">
+                <h2 class="h3 border-bottom pb-2">¿Qué es el Desarrollo en la Nube?</h2>
+                <p>El desarrollo nativo de la nube implica diseñar, construir y ejecutar aplicaciones para aprovechar al máximo el modelo de computación distribuida. En lugar de depender de servidores físicos locales, las aplicaciones se alojan en infraestructuras remotas, permitiendo acceso global y escalabilidad automática.</p>
+                <p>Este enfoque transforma la manera en que se entrega el software, pasando de un modelo tradicional de adquisición de productos a uno de <strong>servicios bajo demanda</strong>, donde solo se paga por los recursos tecnológicos que realmente se consumen.</p>
+            </div>
+
+            <div class="col-lg-5 mb-4">
+                <div class="card shadow-sm h-100 border-0 border-top border-4 border-warning">
+                    <div class="card-header bg-transparent text-center">
+                        <h5 class="mb-0">📍 Infraestructura Real (Googleplex)</h5>
+                        <small class="text-muted">Centro neurálgico del desarrollo en la nube</small>
+                    </div>
+                    <div class="card-body p-0">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=Googleplex&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="300" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="text-center h3 mb-4 mt-5">Modelos de Servicio (Cloud Stack)</h2>
+        <div class="text-center mb-4">
+            
+
+            <img src="cloud.jpg" alt="Modelos de Servicio en la Nube" class="img-fluid rounded shadow">
+
+        </div>
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">1. IaaS</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">Infraestructura como Servicio</h6>
+                        <p class="card-text">Proporciona recursos informáticos virtualizados a través de Internet (servidores, almacenamiento y redes). El desarrollador tiene control total sobre el sistema operativo y la arquitectura subyacente.</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-top-0">
+                        <small class="text-muted">Ejemplo: AWS EC2, Google Compute Engine.</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">2. PaaS</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">Plataforma como Servicio</h6>
+                        <p class="card-text">Ofrece un entorno de desarrollo y despliegue completo. Elimina la necesidad de administrar la infraestructura subyacente, permitiendo a los desarrolladores centrarse únicamente en escribir y desplegar código.</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-top-0">
+                        <small class="text-muted">Ejemplo: Heroku, AWS Elastic Beanstalk.</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title text-danger">3. SaaS</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">Software como Servicio</h6>
+                        <p class="card-text">Proporciona aplicaciones completas y listas para usar que se entregan a través de un navegador web. El proveedor de la nube administra absolutamente todo, desde la infraestructura hasta la interfaz.</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-top-0">
+                        <small class="text-muted">Ejemplo: Gmail, Microsoft 365, Salesforce.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-5">
+        <h2 class="text-center h3 mb-4 mt-5">Modelos de Despliegue</h2>
+        <div class="row align-items-center mb-5">
+            <div class="col-md-4 mb-3">
+                <div class="p-4 bg-white shadow-sm rounded border-start border-5 border-info h-100">
+                    <h4 class="h5">☁️ Nube Pública</h4>
+                    <p class="mb-0 text-muted">Los recursos se ofrecen a través de Internet y se comparten entre múltiples organizaciones. Es altamente escalable y rentable.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="p-4 bg-white shadow-sm rounded border-start border-5 border-secondary h-100">
+                    <h4 class="h5">🏢 Nube Privada</h4>
+                    <p class="mb-0 text-muted">Infraestructura dedicada exclusivamente a una sola organización, ofreciendo el máximo nivel de seguridad y control sobre los datos.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="p-4 bg-white shadow-sm rounded border-start border-5 border-warning h-100">
+                    <h4 class="h5">🔗 Nube Híbrida</h4>
+                    <p class="mb-0 text-muted">Combina nubes públicas y privadas, permitiendo que los datos y las aplicaciones se muevan entre ellas según la flexibilidad requerida.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

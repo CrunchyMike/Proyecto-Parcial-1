@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contenedores - Desarrollo Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Inicio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Web APIs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="microservicios.html">Microservicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contenedores.html">Contenedores</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="devnube.html">DevNube</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="formulario.html">Formulario</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5">
+        <h1 class="text-center mb-5">Contenedores y Orquestación</h1>
+
+        <div class="row mb-5 align-items-center">
+            <div class="col-md-6 mb-4">
+                <h2 class="h3 border-bottom pb-2">¿Qué son los contenedores?</h2>
+                <p>Los contenedores son paquetes de software ligeros que incluyen todos los elementos necesarios para ejecutar una aplicación (código, dependencias, entornos de ejecución y bibliotecas).</p>
+                <p>Actúan como un mecanismo de empaquetado lógico que abstrae la aplicación del entorno en el que se ejecuta realmente. Debido a que virtualizan el sistema operativo, se pueden ejecutar en casi cualquier lugar, como la nube pública, centros de datos privados o el portátil personal de un desarrollador.</p>
+            </div>
+            <div class="col-md-6 mb-4 text-center">
+                <img src="DOCKER.jpg" alt="Diagrama de Contenedores" class="img-fluid rounded shadow">
+                            </div>
+        </div>
+
+        <h2 class="text-center h3 mb-4 mt-5">Ventajas y Casos de Uso</h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 border-top border-4 border-info">
+                    <div class="card-body">
+                        <h5 class="card-title">Desarrollo Ágil y CI/CD</h5>
+                        <p class="card-text text-muted">Permiten a los desarrolladores moverse más rápido sin preocuparse por dependencias. Facilitan la creación de flujos de integración y despliegue continuos (CI/CD) coherentes.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 border-top border-4 border-info">
+                    <div class="card-body">
+                        <h5 class="card-title">Portabilidad y Aislamiento</h5>
+                        <p class="card-text text-muted">Funcionan igual en distintos entornos y virtualizan recursos a nivel de SO, aislando lógicamente las aplicaciones para evitar conflictos.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 border-top border-4 border-info">
+                    <div class="card-body">
+                        <h5 class="card-title">Separación de Responsabilidades</h5>
+                        <p class="card-text text-muted">Los desarrolladores pueden centrarse en la lógica y dependencias, mientras que el equipo de operaciones se encarga del despliegue a escala sin preocuparse por configuraciones específicas de la aplicación.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="text-center h3 mb-4 mt-5">Contenedores vs. Máquinas Virtuales (VM)</h2>
+        <div class="row g-4 mb-4">
+            <div class="col-md-6">
+                <div class="card h-100 border-primary shadow-sm">
+                    <div class="card-header bg-primary text-white text-center">
+                        <h4 class="mb-0">📦 Contenedor</h4>
+                    </div>
+                    <div class="card-body">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><strong>Nivel de virtualización:</strong> Virtualizan a nivel del sistema operativo y comparten el kernel del SO.</li>
+                            <li class="list-group-item"><strong>Peso/Recursos:</strong> Son mucho más ligeros y no utilizan tanta memoria.</li>
+                            <li class="list-group-item"><strong>Funcionamiento:</strong> Tienen una vista del SO aislada lógicamente.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100 border-secondary shadow-sm">
+                    <div class="card-header bg-secondary text-white text-center">
+                        <h4 class="mb-0">🖥️ Máquina Virtual (VM)</h4>
+                    </div>
+                    <div class="card-body">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><strong>Nivel de virtualización:</strong> Virtualizan a nivel de hardware.</li>
+                            <li class="list-group-item"><strong>Peso/Recursos:</strong> Son más pesadas; requieren ejecutar un sistema operativo invitado completo.</li>
+                            <li class="list-group-item"><strong>Funcionamiento:</strong> Un SO invitado se ejecuta sobre un SO anfitrión con acceso al hardware.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="alert alert-info text-center mb-5" role="alert">
+            <strong>💡 Similitud principal:</strong> Ambos empaquetan aplicaciones con sus librerías y dependencias, proporcionando entornos aislados para ejecutar software de forma segura.
+        </div>
+
+        <hr class="my-5">
+        <h2 class="text-center h3 mb-4 mt-5">El Ecosistema: Docker vs. Kubernetes</h2>
+        <div class="row align-items-center mb-5">
+            <div class="col-md-6 text-center mb-4">
+                <img src="Kubernetes-logo.png" alt="Ecosistema de Contenedores" class="img-fluid rounded shadow">
+                            </div>
+            <div class="col-md-6 mb-4">
+                <div class="accordion shadow-sm" id="accordionEcosystem">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDocker">
+                                <strong>🐳 Docker (Empaquetado y Creación)</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseDocker" class="accordion-collapse collapse show" data-bs-parent="#accordionEcosystem">
+                            <div class="accordion-body">
+                                Es una tecnología que popularizó el uso de contenedores modernos. Docker se enfoca en el formato de empaquetado y la creación de la imagen del contenedor. Se utiliza para encapsular las aplicaciones, y estas imágenes resultantes se almacenan y gestionan en servicios de registro (Registry).
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseK8s">
+                                <strong>☸️ Kubernetes (Orquestación y Gestión)</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseK8s" class="accordion-collapse collapse" data-bs-parent="#accordionEcosystem">
+                            <div class="accordion-body">
+                                Es un proyecto de código abierto derivado de las herramientas internas de Google. A diferencia de Docker, Kubernetes se enfoca en la orquestación, gestión y ejecución de aplicaciones en contenedores a gran escala. Su principal labor es ejecutar y coordinar estos contenedores en entornos de producción distribuidos.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
